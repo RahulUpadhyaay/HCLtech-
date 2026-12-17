@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Build / package files
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
